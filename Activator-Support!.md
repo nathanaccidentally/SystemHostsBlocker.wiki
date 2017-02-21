@@ -1,4 +1,4 @@
-This is something I am really excited about... Activator support! You guys have been asking for it, so I delivered! Heres the Activator documentation:
+This is something I am really excited about... Activator support! You guys have been asking for it, so I delivered! It should be available in v1.4.0. Here's the Activator documentation:
 
 **Before you start, you'll need to run a few commands to get Activator support set up.**
 
@@ -22,4 +22,6 @@ To add it as an action in Activator, you'll need to follow a few steps:
 
 5. Next, save it and attach it to your listener. It should return without any issues.
 
-At the end of the Activator command where it says /command, you can put any of the command I have here: https://github.com/nathanaccidentally/SystemHostsBlocker/wiki/Command-Line-(iOS)
+At the end of the Activator command where it says `/command`, you can put any of the commands I have here: https://github.com/nathanaccidentally/SystemHostsBlocker/wiki/Command-Line-(iOS)
+
+Tell me if you find any issues! :P
