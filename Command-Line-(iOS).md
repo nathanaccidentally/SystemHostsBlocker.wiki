@@ -17,5 +17,3 @@ Now you can start running commands. Before each command, you'll need to include 
 `./stash`: Re-stashes hosts file.
 
 These are all the commands are available right now. I will surely be adding more soon!
-
-I don't think you can run these via Activator because you can't run as root. :(
