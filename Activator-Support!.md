@@ -1,6 +1,6 @@
 This is something I am really excited about... Activator support! You guys have been asking for it, so I delivered! Heres the Activator documentation:
 
-Before you start, you'll need to run a few commands to get Activator support set up.
+****Before you start, you'll need to run a few commands to get Activator support set up.
 
 1. Open a Terminal or SSH window.
 
@@ -18,7 +18,7 @@ To add it as an action in Activator, you'll need to follow a few steps:
 
 3. Click the 'Run Command' option.
 
-4. When that option opens, type sudo ./etc/SystemHostsBlocker/command
+4. When that option opens, type `sudo ./etc/SystemHostsBlocker/command`
 
 5. Next, save it and attach it to your listener. It should return without any issues.
 
