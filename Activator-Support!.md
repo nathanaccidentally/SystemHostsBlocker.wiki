@@ -1,6 +1,6 @@
 This is something I am really excited about... Activator support! You guys have been asking for it, so I delivered! Heres the Activator documentation:
 
-****Before you start, you'll need to run a few commands to get Activator support set up.
+**Before you start, you'll need to run a few commands to get Activator support set up.**
 
 1. Open a Terminal or SSH window.
 
