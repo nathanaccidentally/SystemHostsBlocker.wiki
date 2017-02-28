@@ -13,3 +13,5 @@ For security reasons, you might want to check these:
 ./restore = `f38394aa9fdaef5b2829620edac1e93e`
 
 ./stash = `1394c3d6e156e7522de8f1b6aecd3c69`
+
+**As of version 1.4.2, the scripts MD5's are saved in /etc/SystemHostsBlocker/Security. Thanks!**
